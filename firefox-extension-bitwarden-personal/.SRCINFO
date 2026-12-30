@@ -1,6 +1,6 @@
 pkgbase = firefox-extension-bitwarden-personal
 	pkgdesc = Bitwarden browser extension for Firefox
-	pkgver = 2026.11.1
+	pkgver = 2026.11.3
 	pkgrel = 1
 	url = https://github.com/bitwarden/clients
 	arch = any
@@ -14,7 +14,7 @@ pkgbase = firefox-extension-bitwarden-personal
 	makedepends = ttf-droid
 	makedepends = zip
 	optdepends = firefox
-	source = firefox-extension-bitwarden-personal-2026.11.1.tar.gz::https://github.com/bitwarden/clients/archive/refs/tags/browser-v2026.11.1.tar.gz
-	b2sums = 073e4ff5f66f558491122bd1f45732cbaa3b96dea1987ecfef08b29c73cc2700551ee40b343de402aaff4c4a43683b387cc5b0284c2230f2a284bec662de8357
+	source = firefox-extension-bitwarden-personal-2026.11.3.tar.gz::https://github.com/bitwarden/clients/archive/refs/tags/browser-v2026.11.3.tar.gz
+	b2sums = b506542878c230034a949567a2179a6eecb73fe2a2602ece740a55d7185b4b992d9948cec7318734daede436180bb4702a597c80d9f5af138151828242f8d5a2
 
 pkgname = firefox-extension-bitwarden-personal
